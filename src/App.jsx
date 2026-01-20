@@ -3963,7 +3963,7 @@ function IntroductionPage({ setActiveSection, setActiveTab }) {
           <div className="w-12 h-12 mx-auto mb-3 bg-purple-500/20 rounded-lg flex items-center justify-center">
             <Star className="w-7 h-7 text-purple-400" />
           </div>
-          <div className="text-3xl font-bold text-white mb-1">4</div>
+          <div className="text-3xl font-bold text-white mb-1">10</div>
           <div className="text-sm text-gray-400">Foundations</div>
         </div>
         <div className="glass-card bg-opacity-70 bg-blue-950 rounded-xl p-5 border border-blue-900/30 text-center">
